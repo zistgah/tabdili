@@ -1,0 +1,18 @@
+{
+    "_type": "https://in-toto.io/Statement/v1",
+    "predicateType": "https://project-ilm.org/attestations/candor/v1",
+    "subject": [
+        {
+            "name": "zistgah/tabdili",
+            "digest": {
+                "gitCommit": "dce3309897c4de92991ddd80e1edf0e3367e3a8b"
+            }
+        }
+    ],
+    "predicate": {
+        "action": "PUSH",
+        "reason": "fix",
+        "utc": "20260802T233308Z",
+        "host": "ilm01-lin"
+    }
+}
