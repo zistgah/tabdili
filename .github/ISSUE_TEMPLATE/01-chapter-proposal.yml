@@ -1,0 +1,84 @@
+name: Propose a Chapter or Section
+description: Propose a written contribution to the framework
+title: "[Chapter] "
+labels: ["contribution", "proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Contributing to The Geometry of Becoming
+        
+        Thank you for your interest in contributing to this unified geometric framework!
+        
+        **Important Notes:**
+        - You retain all rights to your work.
+        - The repo owner (Abhishek Choudhary) retains final discretion over acceptance.
+        - Accepted contributions are licensed under CC-BY-SA-4.0 unless you specify otherwise.
+        - All chapters must align with the dependency graph; review the book structure before proposing.
+        
+        **CONTRACT & CONTEXT**: See [CONTEXT.md](../CONTEXT.md) for governance clauses. Every issue is managed with the understanding that this is a rigorous research framework, not a free-for-all.
+
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter or Section
+      description: "e.g., Chapter 5 Extension, Appendix A.3, Section 4.2.1"
+      placeholder: "Chapter / Appendix"
+    validations:
+      required: true
+
+  - type: textarea
+    id: outline
+    attributes:
+      label: Outline (2–5 main points)
+      description: Show how this advances the framework and fits the dependency graph
+      placeholder: |
+        1. Main concept
+        2. How it extends existing theory
+        3. Mathematical machinery required
+        4. Implications and applications
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why this matters
+      description: What gap does it fill? What question does it answer?
+
+  - type: textarea
+    id: draft
+    attributes:
+      label: Draft or outline (optional)
+      description: Link to a document, code snippet, or detailed outline
+
+  - type: dropdown
+    id: ai-routing
+    label: Who should review this?
+    options:
+      - "Claude (mathematical rigor & synthesis)"
+      - "ChatGPT (accessibility & pedagogy)"
+      - "Gemini (breadth & novel connections)"
+      - "Human-only (legal/policy matter)"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: Confirmations
+      options:
+        - label: "I have read the book posters and the dependency graph (Chapter Map)"
+          required: true
+        - label: "I understand this framework unifies motion, information, thermodynamics, and agency"
+          required: true
+        - label: "I grant CC-BY-SA-4.0 (or specify below if different)"
+          required: true
+        - label: "I understand contributions are managed via GitHub and reviewed before acceptance"
+          required: true
+
+  - type: textarea
+    id: licensing
+    attributes:
+      label: Licensing notes (if not CC-BY-SA-4.0)
+      description: "e.g., 'I license this under MIT' or 'I retain exclusive rights'"

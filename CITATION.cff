@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+type: book
+title: "The Geometry of Becoming: Motion, Information, and Thermodynamics Across Scales"
+authors:
+  - family-names: Choudhary
+    given-names: Abhishek
+    affiliation: AyeAI
+license: "CC-BY-SA-4.0"
+repository-code: "https://github.com/zistgah/tabdili"

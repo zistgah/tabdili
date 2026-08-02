@@ -1,0 +1,68 @@
+name: Propose a Critique or Open Question
+description: Flag limitations, missing pieces, or unexplored territory
+title: "[Critique] "
+labels: ["feedback", "gaps", "question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Critique and Open Frontiers
+        
+        Identify limitations, unresolved questions, or areas where the framework needs work.
+        
+        Examples of valuable critiques:
+        - "The Arrow of Time is deferred until Part 5, but causality is assumed earlier"
+        - "Active inference assumes Markov blankets, but does this hold for quantum systems?"
+        - "Clinical death model doesn't account for metabolic memory in neurons"
+        - "How does this framework apply to consciousness in non-biological systems?"
+        
+        **CONTRACT & CONTEXT**: See [CONTEXT.md](../CONTEXT.md). Critiques are welcomed as fuel for refinement.
+
+  - type: textarea
+    id: critique
+    attributes:
+      label: What is missing, broken, or unclear?
+      description: State the limitation or gap clearly
+      placeholder: |
+        Example: "Chapter 15 (Semantics) claims meaning emerges from free energy minimization, but doesn't explain how two agents can have conflicting meanings and still cooperate."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Where does this arise?
+      description: "Which chapter, equation, or concept does this relate to?"
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix or research direction
+      description: How might this be addressed? What would you try?
+
+  - type: dropdown
+    id: severity
+    label: Severity
+    options:
+      - "Minor (typo, wording)"
+      - "Moderate (concept needs clarification)"
+      - "Major (framework has a real gap)"
+      - "Open question (unsolved frontier)"
+
+  - type: dropdown
+    id: ai-routing
+    label: Route to
+    options:
+      - "Claude (deep analysis)"
+      - "Gemini (brainstorm alternatives)"
+      - "Human-only"
+
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: I confirm
+      options:
+        - label: "I have read the relevant chapter/poster"
+          required: true
+        - label: "This is an honest gap, not a misunderstanding on my part"
+          required: false

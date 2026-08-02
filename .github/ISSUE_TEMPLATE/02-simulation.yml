@@ -1,0 +1,88 @@
+name: Propose a Simulation or Implementation
+description: Demonstrate the framework in action with code, data, or models
+title: "[Simulation] "
+labels: ["contribution", "simulation", "application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Simulations & Domain Applications
+        
+        Show the framework working in a real domain: biology, robotics, physics, medicine, information theory, etc.
+        
+        Simulations should:
+        - Validate or illustrate one or more concepts from the posters
+        - Use real data or realistic synthetic data
+        - Provide runnable code (Python, JavaScript, Julia, or linked notebook)
+        - Compare results to theory and show agreement or interesting gaps
+        
+        **CONTRACT & CONTEXT**: See [CONTEXT.md](../CONTEXT.md). Simulations are peer-reviewed for correctness and relevance.
+
+  - type: input
+    id: title
+    attributes:
+      label: Simulation Title
+      description: "e.g., 'Hexapod Gait via Gauge Holonomy', 'Amoeba Pseudopod Reconstruction'"
+      placeholder: "Title"
+    validations:
+      required: true
+
+  - type: textarea
+    id: domain
+    attributes:
+      label: Domain, System, and Dataset
+      description: What are you modeling? What data are you using?
+      placeholder: |
+        System: Six-legged insect (Hexapod)
+        Data: High-speed video of walking motion from [Source]
+        Dimensions: 18 DOF (3 per leg), SO(3) rotations
+    validations:
+      required: true
+
+  - type: textarea
+    id: approach
+    attributes:
+      label: How you apply the framework
+      description: Which concepts from the posters? Which equations?
+
+  - type: input
+    id: code-url
+    attributes:
+      label: Code/Notebook URL
+      description: GitHub repo, Colab, Observable, etc.
+      placeholder: "https://github.com/... or https://colab.research.google.com/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: results
+    attributes:
+      label: Results and comparison to theory
+      description: What did you find? Does it match predictions?
+
+  - type: dropdown
+    id: ai-routing
+    label: Preferred AI reviewer
+    options:
+      - "Claude (mathematics & verification)"
+      - "ChatGPT (reproducibility & clarity)"
+      - "Gemini (novelty & extensions)"
+      - "Human-only"
+
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: Confirmations
+      options:
+        - label: "Code is runnable (or instructions provided)"
+          required: true
+        - label: "Data source is documented or synthetic"
+          required: true
+        - label: "I license this under CC-BY-SA-4.0 (or specify below)"
+          required: true
+
+  - type: textarea
+    id: licensing
+    attributes:
+      label: Licensing (if not CC-BY-SA-4.0)
+      description: "e.g., MIT, Apache 2.0, etc."

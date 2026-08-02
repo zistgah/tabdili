@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seed Conversations — The Geometry of Becoming</title>
+  <meta name="description" content="Seed AI conversations on topics from the unified geometric framework.">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --ink: #0a0e27;
+      --acc: #d4a843;
+      --light: #fbf6e9;
+      --gray: #4a5568;
+    }
+    
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--ink);
+      color: var(--light);
+      line-height: 1.6;
+    }
+    
+    header {
+      background: linear-gradient(135deg, #1a1f3a 0%, var(--ink) 100%);
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--acc);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: var(--acc);
+      letter-spacing: 2px;
+    }
+    
+    nav {
+      display: flex;
+      gap: 2rem;
+    }
+    
+    nav a {
+      color: var(--light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s;
+    }
+    
+    nav a:hover {
+      color: var(--acc);
+    }
+    
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--light);
+    }
+    
+    .intro {
+      background: rgba(212, 168, 67, 0.1);
+      border-left: 4px solid var(--acc);
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      border-radius: 4px;
+    }
+    
+    .intro p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+    
+    .seed-form {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2rem;
+      border-radius: 4px;
+      border: 1px solid rgba(212, 168, 67, 0.2);
+      margin-bottom: 2rem;
+    }
+    
+    .form-group {
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    label {
+      font-size: 1rem;
+      color: var(--acc);
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    
+    select, input {
+      padding: 0.75rem;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--light);
+      border: 1px solid rgba(212, 168, 67, 0.3);
+      border-radius: 4px;
+      font-size: 1rem;
+      font-family: 'Georgia', serif;
+    }
+    
+    select option, input::placeholder {
+      background: var(--ink);
+      color: var(--gray);
+    }
+    
+    select:focus, input:focus {
+      outline: none;
+      border-color: var(--acc);
+      background: rgba(255, 255, 255, 0.12);
+    }
+    
+    .role-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    
+    .role-card {
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid rgba(212, 168, 67, 0.3);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-align: center;
+    }
+    
+    .role-card input[type="radio"] {
+      display: none;
+    }
+    
+    .role-card input[type="radio"]:checked + .role-label {
+      color: var(--ink);
+    }
+    
+    .role-card input[type="radio"]:checked + .role-label::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: var(--acc);
+      border-radius: 4px;
+      z-index: -1;
+    }
+    
+    .role-label {
+      position: relative;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    
+    .role-desc {
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+    
+    .buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    
+    button {
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      border: 2px solid var(--acc);
+      background: transparent;
+      color: var(--acc);
+      cursor: pointer;
+      transition: all 0.3s;
+      border-radius: 4px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    
+    button:hover {
+      background: var(--acc);
+      color: var(--ink);
+    }
+    
+    .btn-primary {
+      background: var(--acc);
+      color: var(--ink);
+    }
+    
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--acc);
+    }
+    
+    .prompt-preview {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1.5rem;
+      border-radius: 4px;
+      border: 1px solid rgba(212, 168, 67, 0.2);
+      margin-bottom: 1.5rem;
+      display: none;
+    }
+    
+    .prompt-preview h3 {
+      color: var(--acc);
+      margin-bottom: 1rem;
+    }
+    
+    .prompt-preview pre {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 1rem;
+      border-radius: 4px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--light);
+    }
+    
+    .success-message {
+      display: none;
+      background: rgba(100, 200, 100, 0.15);
+      border-left: 4px solid #64c864;
+      padding: 1.5rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      color: #90ee90;
+    }
+    
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 2rem;
+      text-align: center;
+      border-top: 1px solid var(--acc);
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+    
+    @media (max-width: 768px) {
+      .role-options {
+        grid-template-columns: 1fr;
+      }
+      
+      .buttons {
+        flex-direction: column;
+      }
+      
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ZISTGAH / TABDILI</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="reader.html">Posters</a>
+      <a href="https://github.com/zistgah/tabdili/issues" target="_blank">Contribute</a>
+    </nav>
+  </header>
+  
+  <div class="container">
+    <h1>Seed Conversations</h1>
+    
+    <div class="intro">
+      <p>Explore the framework through guided AI conversations. Select a topic and approach, then seed a conversation in Claude.</p>
+      <p style="margin-top: 1rem; font-size: 0.95rem; color: var(--gray);">Your conversation will be your own — save it in your Claude account for future reference and contribution.</p>
+    </div>
+    
+    <div class="success-message" id="successMessage">
+      ✓ Prompt copied! Opening Claude...
+    </div>
+    
+    <form class="seed-form" id="seedForm">
+      <div class="form-group">
+        <label for="topicSelect">Topic:</label>
+        <select id="topicSelect" required>
+          <option value="">Select a topic from the posters</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label>Conversation Style:</label>
+        <div class="role-options" id="roleOptions">
+          <label class="role-card">
+            <input type="radio" name="role" value="explore" checked>
+            <div class="role-label">Explore</div>
+            <div class="role-desc">Beginner-friendly introduction</div>
+          </label>
+          
+          <label class="role-card">
+            <input type="radio" name="role" value="apply">
+            <div class="role-label">Apply</div>
+            <div class="role-desc">Domain-specific example or simulation</div>
+          </label>
+          
+          <label class="role-card">
+            <input type="radio" name="role" value="critique">
+            <div class="role-label">Critique</div>
+            <div class="role-desc">Technical depth and limitations</div>
+          </label>
+        </div>
+      </div>
+      
+      <div class="prompt-preview" id="promptPreview">
+        <h3>Preview</h3>
+        <pre id="promptText"></pre>
+      </div>
+      
+      <div class="buttons">
+        <button type="button" id="previewBtn" class="btn-secondary">Preview Prompt</button>
+        <button type="button" id="seedBtn" class="btn-primary">Seed in Claude</button>
+      </div>
+    </form>
+  </div>
+  
+  <footer>
+    <p>© 1993–2026 Abhishek Choudhary. All rights reserved.</p>
+    <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--gray);">Conversations are governed by <a href="https://claude.ai" style="color: var(--acc);">Anthropic's Claude Terms</a></p>
+  </footer>
+  
+  <script>
+    let allPosters = [];
+    let seedDatabase = {};
+    
+    async function loadData() {
+      try {
+        const response = await fetch('assets/metadata/tabdili-index.json');
+        const data = await response.json();
+        allPosters = data.posters;
+        
+        buildSeedDatabase();
+        populateTopics();
+        applyQueryParams();
+        
+        document.getElementById('previewBtn').addEventListener('click', showPreview);
+        document.getElementById('seedBtn').addEventListener('click', seedConversation);
+      } catch (e) {
+        console.error('Failed to load data:', e);
+        document.getElementById('topicSelect').innerHTML = '<option disabled>Failed to load topics</option>';
+      }
+    }
+    
+    function buildSeedDatabase() {
+      allPosters.forEach(poster => {
+        seedDatabase[poster.id] = {
+          title: poster.title,
+          chapter: poster.chapter,
+          part: poster.part,
+          seeds: {}
+        };
+        
+        poster.seeds.forEach(seed => {
+          seedDatabase[poster.id].seeds[seed.role] = seed.label;
+        });
+      });
+    }
+    
+    function populateTopics() {
+      const select = document.getElementById('topicSelect');
+      allPosters.forEach(p => {
+        const option = document.createElement('option');
+        option.value = p.id;
+        option.textContent = `${p.title} (${p.chapter ? 'Ch ' + p.chapter : p.part})`;
+        select.appendChild(option);
+      });
+    }
+    
+    function applyQueryParams() {
+      const params = new URLSearchParams(window.location.search);
+      const posterId = params.get('poster');
+      const role = params.get('role');
+      
+      if (posterId) {
+        document.getElementById('topicSelect').value = posterId;
+        if (role) {
+          document.querySelector(`input[name="role"][value="${role}"]`).checked = true;
+        }
+      }
+    }
+    
+    function getSeedPrompt() {
+      const posterId = document.getElementById('topicSelect').value;
+      const role = document.querySelector('input[name="role"]:checked').value;
+      
+      if (!posterId) return null;
+      
+      const poster = allPosters.find(p => p.id === posterId);
+      const seed = poster.seeds.find(s => s.role === role);
+      
+      if (!seed) return null;
+      
+      const prompt = `From "The Geometry of Becoming" by Abhishek Choudhary:
+
+**Poster**: ${poster.title}
+**Chapter**: ${poster.chapter ? `Chapter ${poster.chapter} (${poster.part})` : poster.part}
+**Topics**: ${poster.topics.join(', ')}
+
+**Question**: ${seed.label}
+
+Please help me understand this concept from the framework. ${
+  role === 'explore' ? 'Use intuitive language and avoid heavy mathematics where possible.' :
+  role === 'apply' ? 'Show me a concrete example or simulation in a specific domain.' :
+  'Help me identify limitations, edge cases, and open questions.'
+}
+
+---
+*This conversation is part of exploring "The Geometry of Becoming" — an open research effort. You can contribute feedback or extensions via https://github.com/zistgah/tabdili/issues*`;
+      
+      return prompt;
+    }
+    
+    function showPreview() {
+      const prompt = getSeedPrompt();
+      if (!prompt) {
+        alert('Please select a topic.');
+        return;
+      }
+      
+      document.getElementById('promptText').textContent = prompt;
+      document.getElementById('promptPreview').style.display = 'block';
+      document.getElementById('promptPreview').scrollIntoView({ behavior: 'smooth' });
+    }
+    
+    async function seedConversation() {
+      const prompt = getSeedPrompt();
+      if (!prompt) {
+        alert('Please select a topic and role.');
+        return;
+      }
+      
+      // Copy to clipboard
+      try {
+        await navigator.clipboard.writeText(prompt);
+        
+        // Show success message
+        const msg = document.getElementById('successMessage');
+        msg.style.display = 'block';
+        msg.scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => msg.style.display = 'none', 3000);
+        
+        // Open Claude
+        window.open('https://claude.ai', '_blank');
+      } catch (e) {
+        alert('Failed to copy. Please try again.');
+      }
+    }
+    
+    loadData();
+  </script>
+</body>
+</html>

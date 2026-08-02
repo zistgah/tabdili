@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Geometry of Becoming</title>
+  <meta name="description" content="A unified geometric framework connecting motion, information, thermodynamics, agency, and the nature of life.">
+  <meta name="theme-color" content="#0a0e27">
+  <meta property="og:title" content="The Geometry of Becoming">
+  <meta property="og:description" content="Motion, Information, and Thermodynamics Across Scales">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:type" content="website">
+  
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icons/favicon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon-512.png">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --ink: #0a0e27;
+      --acc: #d4a843;
+      --light: #fbf6e9;
+      --gray: #4a5568;
+    }
+    
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--ink);
+      color: var(--light);
+      line-height: 1.6;
+    }
+    
+    header {
+      background: linear-gradient(135deg, #1a1f3a 0%, var(--ink) 100%);
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--acc);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: var(--acc);
+      letter-spacing: 2px;
+    }
+    
+    nav {
+      display: flex;
+      gap: 2rem;
+    }
+    
+    nav a {
+      color: var(--light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s;
+    }
+    
+    nav a:hover {
+      color: var(--acc);
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      margin: 4rem 0;
+    }
+    
+    .book-cover {
+      text-align: center;
+    }
+    
+    .book-cover img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+      transition: transform 0.3s;
+    }
+    
+    .book-cover img:hover {
+      transform: scale(1.02);
+    }
+    
+    .book-content h1 {
+      font-size: 3.5rem;
+      margin-bottom: 0.5rem;
+      color: var(--light);
+      line-height: 1.1;
+    }
+    
+    .book-content .subtitle {
+      font-size: 1.5rem;
+      color: var(--acc);
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+    
+    .book-content p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+    
+    .cta-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+    
+    button, .btn {
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      border: 2px solid var(--acc);
+      background: transparent;
+      color: var(--acc);
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      display: inline-block;
+      border-radius: 4px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    
+    button:hover, .btn:hover {
+      background: var(--acc);
+      color: var(--ink);
+    }
+    
+    .btn-primary {
+      background: var(--acc);
+      color: var(--ink);
+      border-color: var(--acc);
+    }
+    
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--acc);
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 4rem 0;
+    }
+    
+    .feature-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2rem;
+      border-radius: 4px;
+      border-left: 4px solid var(--acc);
+      transition: all 0.3s;
+    }
+    
+    .feature-card:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateX(4px);
+    }
+    
+    .feature-card h3 {
+      color: var(--acc);
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+    }
+    
+    .feature-card p {
+      font-size: 0.95rem;
+    }
+    
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 2rem;
+      text-align: center;
+      border-top: 1px solid var(--acc);
+      margin-top: 4rem;
+      font-size: 0.9rem;
+    }
+    
+    .doi-badge {
+      display: inline-block;
+      background: var(--acc);
+      color: var(--ink);
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      font-weight: bold;
+      margin-top: 1rem;
+      font-family: 'Courier New', monospace;
+    }
+    
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      
+      .book-content h1 {
+        font-size: 2.5rem;
+      }
+      
+      nav {
+        gap: 1rem;
+        font-size: 0.8rem;
+      }
+      
+      .cta-buttons {
+        flex-direction: column;
+      }
+      
+      button, .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ZISTGAH / TABDILI</div>
+    <nav>
+      <a href="#explore">Explore</a>
+      <a href="reader.html">Posters</a>
+      <a href="seed.html">Conversations</a>
+      <a href="https://github.com/zistgah/tabdili/issues" target="_blank">Contribute</a>
+    </nav>
+  </header>
+  
+  <div class="container">
+    <div class="hero" id="explore">
+      <div class="book-cover">
+        <img src="assets/posters/22804.png" alt="The Geometry of Becoming - Book Cover">
+      </div>
+      
+      <div class="book-content">
+        <h1>The Geometry of Becoming</h1>
+        <div class="subtitle">Motion, Information, and Thermodynamics Across Scales</div>
+        
+        <p>A unified geometric framework that connects physics, biology, information theory, and thermodynamics into one coherent mathematical architecture.</p>
+        
+        <p>From the motion of particles to the emergence of life, from meaning to mind — this book reveals how all scales of becoming are governed by the same topological and geometric principles.</p>
+        
+        <div class="cta-buttons">
+          <a href="reader.html" class="btn btn-primary">Explore Posters</a>
+          <a href="seed.html" class="btn">Seed Conversations</a>
+          <a href="https://github.com/zistgah/tabdili/issues" class="btn" target="_blank">Contribute</a>
+        </div>
+        
+        <div class="doi-badge" id="doiBadge" style="display: none;">
+          DOI: <span id="doiValue"></span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="features">
+      <div class="feature-card">
+        <h3>30 Chapters</h3>
+        <p>Nine parts spanning foundations, universal geometry, information, thermodynamics, ontology, and clinical applications.</p>
+      </div>
+      
+      <div class="feature-card">
+        <h3>Unifying Framework</h3>
+        <p>One mathematical language for motion, communication, semantics, agency, and adaptive organization.</p>
+      </div>
+      
+      <div class="feature-card">
+        <h3>Interactive Exploration</h3>
+        <p>Seed AI conversations, propose contributions, simulate concepts, and engage with the framework.</p>
+      </div>
+      
+      <div class="feature-card">
+        <h3>Open Research</h3>
+        <p>Contribute chapters, critique ideas, design experiments, and extend the theory across domains.</p>
+      </div>
+    </div>
+  </div>
+  
+  <footer>
+    <p>© 1993–2026 Abhishek Choudhary. All rights reserved. | CC-BY-SA-4.0 for selected content | <a href="CITATION.cff" style="color: var(--acc);">Cite this work</a></p>
+    <p id="doiFooter" style="margin-top: 1rem; display: none;">DOI: <span id="doiFooterValue"></span></p>
+  </footer>
+  
+  <script>
+    // Load DOI from metadata if available
+    async function loadMetadata() {
+      try {
+        const response = await fetch('assets/metadata/tabdili-index.json');
+        const data = await response.json();
+        if (data.doi) {
+          document.getElementById('doiBadge').style.display = 'block';
+          document.getElementById('doiValue').textContent = data.doi;
+          document.getElementById('doiFooter').style.display = 'block';
+          document.getElementById('doiFooterValue').textContent = data.doi;
+        }
+      } catch (e) {
+        console.log('Metadata not yet loaded (pre-mint)');
+      }
+    }
+    
+    // Register service worker
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(e => console.log('SW registration:', e));
+    }
+    
+    loadMetadata();
+  </script>
+</body>
+</html>

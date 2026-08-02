@@ -1,0 +1,462 @@
+{
+  "version": "1.0.0",
+  "title": "The Geometry of Becoming: Motion, Information, and Thermodynamics Across Scales",
+  "author": "Abhishek Choudhary",
+  "copyright": "© 1993–2026 Abhishek Choudhary. All rights reserved.",
+  "license": "CC-BY-SA-4.0",
+  "doi": null,
+  "posters": [
+    {
+      "id": "poster-001",
+      "filename": "22783.png",
+      "title": "An Absolute Mathematical Algebra for Range of Motion & Locomotion",
+      "subtitle": "From Human Skeletons to Amoebic Flow",
+      "chapter": 1,
+      "part": "Part I & II",
+      "topics": ["differential-geometry", "lie-groups", "kinematics", "se3", "so3", "configuration-manifolds", "locomotion"],
+      "seeds": [
+        {
+          "label": "Explain SE(3) for a beginner",
+          "role": "explore"
+        },
+        {
+          "label": "Apply SE(3) to robot arm kinematics",
+          "role": "apply"
+        },
+        {
+          "label": "Why is SO(3) the right rotation group?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-002",
+      "filename": "22789.png",
+      "title": "The Mathematics of Life, Death, Mind, and Consciousness",
+      "subtitle": "A Topological Dictionary Within the Containing Frame",
+      "chapter": 21,
+      "part": "Part VII",
+      "topics": ["ontology", "life", "death", "mind", "consciousness", "markov-blankets", "topology", "non-equilibrium"],
+      "seeds": [
+        {
+          "label": "What is NESS in the framework?",
+          "role": "explore"
+        },
+        {
+          "label": "Diagnose clinical death using NESS collapse",
+          "role": "apply"
+        },
+        {
+          "label": "Is consciousness really recursive gauge geometry?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-003",
+      "filename": "22790.png",
+      "title": "The Geometric Engine of Existence",
+      "subtitle": "Agency, Autopoiesis and Intent in a Unified Geometric Framework",
+      "chapter": 19,
+      "part": "Part VI",
+      "topics": ["agency", "autopoiesis", "intent", "free-energy", "active-inference", "geometry"],
+      "seeds": [
+        {
+          "label": "How does agency emerge from geometry?",
+          "role": "explore"
+        },
+        {
+          "label": "Model an organism's agency loop",
+          "role": "apply"
+        },
+        {
+          "label": "Is this circular (intention causes action causes belief change)?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-004",
+      "filename": "22791.png",
+      "title": "Toward a Geometric Theory of Motion, Information, Agency, Thermodynamics, Adaptive Organization, and Becoming",
+      "subtitle": "A Unified Framework Across Scales, Systems, and Realms",
+      "chapter": 30,
+      "part": "Part IX",
+      "topics": ["unification", "motion", "communication", "semantics", "agency", "thermodynamics", "becoming"],
+      "seeds": [
+        {
+          "label": "Show how all seven layers interconnect",
+          "role": "explore"
+        },
+        {
+          "label": "Apply this framework to an actual complex system",
+          "role": "apply"
+        },
+        {
+          "label": "What is assumed but not proven?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-005",
+      "filename": "22787.png",
+      "title": "The Holy Grail of Locomotion",
+      "subtitle": "Gauge Theory Over a Principal Fiber Bundle",
+      "chapter": 5,
+      "part": "Part II",
+      "topics": ["gauge-theory", "principal-bundles", "holonomy", "locomotion", "geometric-phase", "reconstruction-equation"],
+      "seeds": [
+        {
+          "label": "Explain the Universal Reconstruction Equation",
+          "role": "explore"
+        },
+        {
+          "label": "Calculate holonomy for a 6-legged gait",
+          "role": "apply"
+        },
+        {
+          "label": "Does this actually predict which gaits are stable?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-006",
+      "filename": "22788.png",
+      "title": "The Universal Reconstruction Equation Across All Scales, Dimensions, and Domains",
+      "subtitle": "From Biological Locomotion to Artificial Mechanics, Higher Dimensions, and the Cosmos",
+      "chapter": 8,
+      "part": "Part II",
+      "topics": ["universal-reconstruction", "se-n", "higher-dimensions", "relativity", "quantum-geometry", "spacecraft", "submarines"],
+      "seeds": [
+        {
+          "label": "What happens in 4D? Can creatures rotate in higher dimensions?",
+          "role": "explore"
+        },
+        {
+          "label": "Design a submarine's propulsion using this equation",
+          "role": "apply"
+        },
+        {
+          "label": "Does SE(n) break down at relativistic speeds?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-007",
+      "filename": "22792.png",
+      "title": "The Geometry of Relative Reality",
+      "subtitle": "Worldtubes, Constructive Frames, and Shifting Reference Frames",
+      "chapter": 10,
+      "part": "Part III",
+      "topics": ["relative-geometry", "worldtubes", "constructive-frames", "diffeomorphisms", "cartan-frames", "general-covariance"],
+      "seeds": [
+        {
+          "label": "What is a worldtube and why does it matter for motion?",
+          "role": "explore"
+        },
+        {
+          "label": "Show how two organisms interact via constructive frames",
+          "role": "apply"
+        },
+        {
+          "label": "Is the distinction between absolute and relative motion real or conventional?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-008",
+      "filename": "22793.png",
+      "title": "From Syntax to Semantics",
+      "subtitle": "The Mathematical Geometry of Meaning",
+      "chapter": 15,
+      "part": "Part IV",
+      "topics": ["semantics", "information-geometry", "fisher-metric", "markov-blankets", "free-energy", "pragmatics"],
+      "seeds": [
+        {
+          "label": "How does a symbol gain meaning geometrically?",
+          "role": "explore"
+        },
+        {
+          "label": "Trace the information flow through a neural decoder",
+          "role": "apply"
+        },
+        {
+          "label": "Can this framework explain misunderstanding and ambiguity?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-009",
+      "filename": "22794.png",
+      "title": "Clinical Death and Resuscitation",
+      "subtitle": "A Geometric, Thermodynamic, and Topological Derivation",
+      "chapter": 25,
+      "part": "Part VIII",
+      "topics": ["clinical-death", "resuscitation", "markov-blankets", "probability-currents", "thermodynamics", "reversibility"],
+      "seeds": [
+        {
+          "label": "What mathematically distinguishes clinical from biological death?",
+          "role": "explore"
+        },
+        {
+          "label": "Model the reversibility window for cardiac arrest",
+          "role": "apply"
+        },
+        {
+          "label": "Can consciousness persist through NESS collapse?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-010",
+      "filename": "22795.png",
+      "title": "A Geometric Theory of Unified Action and Information",
+      "subtitle": "From Subatomic to Cosmological · From Biological to Engineered · From Kinematics to Communication",
+      "chapter": 28,
+      "part": "Part IX",
+      "topics": ["unification", "action", "information", "kinematics", "communication", "scales"],
+      "seeds": [
+        {
+          "label": "Are locomotion and communication really the same phenomenon?",
+          "role": "explore"
+        },
+        {
+          "label": "Model both for a social insect colony",
+          "role": "apply"
+        },
+        {
+          "label": "Where does this analogy break down?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-011",
+      "filename": "22796.png",
+      "title": "The Value of a Unified Geometric Theory",
+      "subtitle": "A Foundational, Paradigm-Shifting Framework",
+      "chapter": 29,
+      "part": "Part IX",
+      "topics": ["value", "foundations", "paradigm-shift", "monism", "agi", "synthetic-life", "diagnostics"],
+      "seeds": [
+        {
+          "label": "Why is this framework different from existing unification attempts?",
+          "role": "explore"
+        },
+        {
+          "label": "Design an AGI system using these principles",
+          "role": "apply"
+        },
+        {
+          "label": "What assumptions are hidden in the foundational claims?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-012",
+      "filename": "22797.png",
+      "title": "Dissipative Geometry: Non-Equilibrium Thermodynamics, Stochastic Flows, and the Arrow of Time",
+      "subtitle": "Uniting Geometric Phase with Thermodynamic Dissipation",
+      "chapter": 16,
+      "part": "Part V",
+      "topics": ["thermodynamics", "dissipation", "arrow-of-time", "metriplectic-geometry", "generic-equation", "stochastic-flows"],
+      "seeds": [
+        {
+          "label": "Why does entropy production have a direction?",
+          "role": "explore"
+        },
+        {
+          "label": "Calculate dissipative work for a swimming organism",
+          "role": "apply"
+        },
+        {
+          "label": "Can an organism 'reverse' the arrow of time locally?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-013",
+      "filename": "22798.png",
+      "title": "Communication, Resolution, and Information Geometry",
+      "subtitle": "A Unified Framework Across Multi-Scale, Multi-Manifold Containing Frames",
+      "chapter": 13,
+      "part": "Part IV",
+      "topics": ["communication", "information-geometry", "sheaves", "multi-resolution", "shannon-entropy", "channel-capacity"],
+      "seeds": [
+        {
+          "label": "What is a sheaf and why does communication need one?",
+          "role": "explore"
+        },
+        {
+          "label": "Compute channel capacity for a biological signaling pathway",
+          "role": "apply"
+        },
+        {
+          "label": "Does this framework apply to quantum entanglement?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-014",
+      "filename": "22799.png",
+      "title": "The Universal Algorithm of Life",
+      "subtitle": "Geometric Mechanics for Locomotion Across All Scales",
+      "chapter": 4,
+      "part": "Part I",
+      "topics": ["locomotion", "algorithm", "universal-reconstruction", "three-regimes", "holonomy", "geometric-mechanics"],
+      "seeds": [
+        {
+          "label": "Is there one algorithm that describes all motion?",
+          "role": "explore"
+        },
+        {
+          "label": "Simulate a bacterium using this algorithm",
+          "role": "apply"
+        },
+        {
+          "label": "Why do the three regimes exist at all?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-015",
+      "filename": "22800.png",
+      "title": "A Unified Differential-Geometric Framework for Range of Motion & Locomotion Across the Tree of Life",
+      "subtitle": "Extending ROM Algebras from Winged & Wriggling Creatures to Cephalopods, Collectives, Active Sheets, Ciliated Synthetics",
+      "chapter": 4,
+      "part": "Part I",
+      "topics": ["tree-of-life", "rom", "configuration-manifolds", "differential-geometry", "collective-locomotion", "synthetic-biology"],
+      "seeds": [
+        {
+          "label": "What mathematical structures distinguish insect vs cephalopod locomotion?",
+          "role": "explore"
+        },
+        {
+          "label": "Design a soft robot leg using cephalopod geometry",
+          "role": "apply"
+        },
+        {
+          "label": "Can slime mold colonies compute geometric integrals?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-016",
+      "filename": "22801.png",
+      "title": "The Geometry of Becoming",
+      "subtitle": "Motion, Information, and Thermodynamics Across Scales",
+      "chapter": 30,
+      "part": "Part IX",
+      "topics": ["becoming", "unification", "existence", "motion", "communication", "thermodynamics", "life"],
+      "seeds": [
+        {
+          "label": "What does 'becoming' mean in this framework?",
+          "role": "explore"
+        },
+        {
+          "label": "Describe a living system as 'becoming' rather than 'being'",
+          "role": "apply"
+        },
+        {
+          "label": "Is this metaphysically sound or just mathematical?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-017",
+      "filename": "22802.png",
+      "title": "The Value of a Unified Geometric Theory",
+      "subtitle": "A Foundational, Paradigm-Shifting Framework",
+      "chapter": 29,
+      "part": "Part IX",
+      "topics": ["value-proposition", "monism", "artificial-intelligence", "synthetic-life", "diagnostics"],
+      "seeds": [
+        {
+          "label": "How does this framework guide AGI safety?",
+          "role": "explore"
+        },
+        {
+          "label": "Use this to design a self-preserving robot",
+          "role": "apply"
+        },
+        {
+          "label": "Does unification imply reductionism or eliminate it?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-018",
+      "filename": "22803.png",
+      "title": "A Geometric Theory of Unified Action and Information",
+      "subtitle": "Survey, Gaps, and Novelty of a Unified Framework Spanning Biomechanics, Physics, Communication, and Information Geometry",
+      "chapter": 27,
+      "part": "Part IX",
+      "topics": ["unified-theory", "gaps", "frontiers", "novelty", "cross-domain-synthesis"],
+      "seeds": [
+        {
+          "label": "What are the three critical pillars still missing?",
+          "role": "explore"
+        },
+        {
+          "label": "Sketch a research program to close the gaps",
+          "role": "apply"
+        },
+        {
+          "label": "Are some gaps fundamental (unsolvable)?",
+          "role": "critique"
+        }
+      ]
+    },
+    {
+      "id": "poster-019",
+      "filename": "22804.png",
+      "title": "The Geometry of Becoming (Book Cover)",
+      "subtitle": "Motion, Information, and Thermodynamics Across Scales",
+      "chapter": null,
+      "part": "Cover",
+      "topics": ["cover", "unified-framework", "overview"],
+      "seeds": [
+        {
+          "label": "Start an introduction to the framework",
+          "role": "explore"
+        }
+      ]
+    },
+    {
+      "id": "poster-020",
+      "filename": "22805.png",
+      "title": "Chapter Map and Canonical Overview",
+      "subtitle": "Complete Structure: Parts I–IX, Chapters 1–30, Appendices A–H",
+      "chapter": null,
+      "part": "Roadmap",
+      "topics": ["roadmap", "structure", "dependencies", "ontology"],
+      "seeds": [
+        {
+          "label": "Where should I start reading?",
+          "role": "explore"
+        },
+        {
+          "label": "How do appendices extend the core theory?",
+          "role": "apply"
+        },
+        {
+          "label": "What is the true order of dependencies?",
+          "role": "critique"
+        }
+      ]
+    }
+  ]
+}
