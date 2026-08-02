@@ -1,0 +1,26 @@
+{
+  "title": "The Geometry of Becoming: Motion, Information, and Thermodynamics Across Scales",
+  "version": "1.0.0",
+  "doi": null,
+  "license": "cc-by-sa-4.0",
+  "artifacts": [
+    {
+      "name": "tabdili-site.zip",
+      "size": 45473013,
+      "sha256": "c2d0c1c4880c078617085222a48bb928b08b9b1ecb0cd89be8207d019d34e4fb"
+    }
+  ],
+  "metadata_files": [
+    "metadata.json",
+    "zenodo.json",
+    "datacite.json",
+    "codemeta.json",
+    "CITATION.cff"
+  ],
+  "reproducibility": {
+    "checksums": {
+      "tabdili-site.zip": "c2d0c1c4880c078617085222a48bb928b08b9b1ecb0cd89be8207d019d34e4fb"
+    },
+    "tool": "misty-doi"
+  }
+}

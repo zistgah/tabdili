@@ -1,0 +1,18 @@
+{
+  "tool": "misty-doi",
+  "state": "published",
+  "doi": "10.5281/zenodo.21764943",
+  "concept_doi": "10.5281/zenodo.21764942",
+  "record_url": "https://zenodo.org/record/21764943",
+  "deposition_id": 21764943,
+  "bucket": "https://zenodo.org/api/files/8d455612-0d77-4524-9788-c72f8ec59659",
+  "sandbox": false,
+  "files": [
+    {
+      "name": "tabdili-site.zip",
+      "size": 45473013,
+      "sha256": "c2d0c1c4880c078617085222a48bb928b08b9b1ecb0cd89be8207d019d34e4fb"
+    }
+  ],
+  "generated_at": "2026-08-02T23:32:59+00:00"
+}

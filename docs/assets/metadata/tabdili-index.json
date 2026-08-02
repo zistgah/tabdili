@@ -2,9 +2,9 @@
   "version": "1.0.0",
   "title": "The Geometry of Becoming: Motion, Information, and Thermodynamics Across Scales",
   "author": "Abhishek Choudhary",
-  "copyright": "© 1993–2026 Abhishek Choudhary. All rights reserved.",
+  "copyright": "\u00a9 1993\u20132026 Abhishek Choudhary. All rights reserved.",
   "license": "CC-BY-SA-4.0",
-  "doi": null,
+  "doi": "10.5281/zenodo.21764943",
   "posters": [
     {
       "id": "poster-001",
@@ -13,7 +13,15 @@
       "subtitle": "From Human Skeletons to Amoebic Flow",
       "chapter": 1,
       "part": "Part I & II",
-      "topics": ["differential-geometry", "lie-groups", "kinematics", "se3", "so3", "configuration-manifolds", "locomotion"],
+      "topics": [
+        "differential-geometry",
+        "lie-groups",
+        "kinematics",
+        "se3",
+        "so3",
+        "configuration-manifolds",
+        "locomotion"
+      ],
       "seeds": [
         {
           "label": "Explain SE(3) for a beginner",
@@ -36,7 +44,16 @@
       "subtitle": "A Topological Dictionary Within the Containing Frame",
       "chapter": 21,
       "part": "Part VII",
-      "topics": ["ontology", "life", "death", "mind", "consciousness", "markov-blankets", "topology", "non-equilibrium"],
+      "topics": [
+        "ontology",
+        "life",
+        "death",
+        "mind",
+        "consciousness",
+        "markov-blankets",
+        "topology",
+        "non-equilibrium"
+      ],
       "seeds": [
         {
           "label": "What is NESS in the framework?",
@@ -59,7 +76,14 @@
       "subtitle": "Agency, Autopoiesis and Intent in a Unified Geometric Framework",
       "chapter": 19,
       "part": "Part VI",
-      "topics": ["agency", "autopoiesis", "intent", "free-energy", "active-inference", "geometry"],
+      "topics": [
+        "agency",
+        "autopoiesis",
+        "intent",
+        "free-energy",
+        "active-inference",
+        "geometry"
+      ],
       "seeds": [
         {
           "label": "How does agency emerge from geometry?",
@@ -82,7 +106,15 @@
       "subtitle": "A Unified Framework Across Scales, Systems, and Realms",
       "chapter": 30,
       "part": "Part IX",
-      "topics": ["unification", "motion", "communication", "semantics", "agency", "thermodynamics", "becoming"],
+      "topics": [
+        "unification",
+        "motion",
+        "communication",
+        "semantics",
+        "agency",
+        "thermodynamics",
+        "becoming"
+      ],
       "seeds": [
         {
           "label": "Show how all seven layers interconnect",
@@ -105,7 +137,14 @@
       "subtitle": "Gauge Theory Over a Principal Fiber Bundle",
       "chapter": 5,
       "part": "Part II",
-      "topics": ["gauge-theory", "principal-bundles", "holonomy", "locomotion", "geometric-phase", "reconstruction-equation"],
+      "topics": [
+        "gauge-theory",
+        "principal-bundles",
+        "holonomy",
+        "locomotion",
+        "geometric-phase",
+        "reconstruction-equation"
+      ],
       "seeds": [
         {
           "label": "Explain the Universal Reconstruction Equation",
@@ -128,7 +167,15 @@
       "subtitle": "From Biological Locomotion to Artificial Mechanics, Higher Dimensions, and the Cosmos",
       "chapter": 8,
       "part": "Part II",
-      "topics": ["universal-reconstruction", "se-n", "higher-dimensions", "relativity", "quantum-geometry", "spacecraft", "submarines"],
+      "topics": [
+        "universal-reconstruction",
+        "se-n",
+        "higher-dimensions",
+        "relativity",
+        "quantum-geometry",
+        "spacecraft",
+        "submarines"
+      ],
       "seeds": [
         {
           "label": "What happens in 4D? Can creatures rotate in higher dimensions?",
@@ -151,7 +198,14 @@
       "subtitle": "Worldtubes, Constructive Frames, and Shifting Reference Frames",
       "chapter": 10,
       "part": "Part III",
-      "topics": ["relative-geometry", "worldtubes", "constructive-frames", "diffeomorphisms", "cartan-frames", "general-covariance"],
+      "topics": [
+        "relative-geometry",
+        "worldtubes",
+        "constructive-frames",
+        "diffeomorphisms",
+        "cartan-frames",
+        "general-covariance"
+      ],
       "seeds": [
         {
           "label": "What is a worldtube and why does it matter for motion?",
@@ -174,7 +228,14 @@
       "subtitle": "The Mathematical Geometry of Meaning",
       "chapter": 15,
       "part": "Part IV",
-      "topics": ["semantics", "information-geometry", "fisher-metric", "markov-blankets", "free-energy", "pragmatics"],
+      "topics": [
+        "semantics",
+        "information-geometry",
+        "fisher-metric",
+        "markov-blankets",
+        "free-energy",
+        "pragmatics"
+      ],
       "seeds": [
         {
           "label": "How does a symbol gain meaning geometrically?",
@@ -197,7 +258,14 @@
       "subtitle": "A Geometric, Thermodynamic, and Topological Derivation",
       "chapter": 25,
       "part": "Part VIII",
-      "topics": ["clinical-death", "resuscitation", "markov-blankets", "probability-currents", "thermodynamics", "reversibility"],
+      "topics": [
+        "clinical-death",
+        "resuscitation",
+        "markov-blankets",
+        "probability-currents",
+        "thermodynamics",
+        "reversibility"
+      ],
       "seeds": [
         {
           "label": "What mathematically distinguishes clinical from biological death?",
@@ -217,10 +285,17 @@
       "id": "poster-010",
       "filename": "22795.png",
       "title": "A Geometric Theory of Unified Action and Information",
-      "subtitle": "From Subatomic to Cosmological · From Biological to Engineered · From Kinematics to Communication",
+      "subtitle": "From Subatomic to Cosmological \u00b7 From Biological to Engineered \u00b7 From Kinematics to Communication",
       "chapter": 28,
       "part": "Part IX",
-      "topics": ["unification", "action", "information", "kinematics", "communication", "scales"],
+      "topics": [
+        "unification",
+        "action",
+        "information",
+        "kinematics",
+        "communication",
+        "scales"
+      ],
       "seeds": [
         {
           "label": "Are locomotion and communication really the same phenomenon?",
@@ -243,7 +318,15 @@
       "subtitle": "A Foundational, Paradigm-Shifting Framework",
       "chapter": 29,
       "part": "Part IX",
-      "topics": ["value", "foundations", "paradigm-shift", "monism", "agi", "synthetic-life", "diagnostics"],
+      "topics": [
+        "value",
+        "foundations",
+        "paradigm-shift",
+        "monism",
+        "agi",
+        "synthetic-life",
+        "diagnostics"
+      ],
       "seeds": [
         {
           "label": "Why is this framework different from existing unification attempts?",
@@ -266,7 +349,14 @@
       "subtitle": "Uniting Geometric Phase with Thermodynamic Dissipation",
       "chapter": 16,
       "part": "Part V",
-      "topics": ["thermodynamics", "dissipation", "arrow-of-time", "metriplectic-geometry", "generic-equation", "stochastic-flows"],
+      "topics": [
+        "thermodynamics",
+        "dissipation",
+        "arrow-of-time",
+        "metriplectic-geometry",
+        "generic-equation",
+        "stochastic-flows"
+      ],
       "seeds": [
         {
           "label": "Why does entropy production have a direction?",
@@ -289,7 +379,14 @@
       "subtitle": "A Unified Framework Across Multi-Scale, Multi-Manifold Containing Frames",
       "chapter": 13,
       "part": "Part IV",
-      "topics": ["communication", "information-geometry", "sheaves", "multi-resolution", "shannon-entropy", "channel-capacity"],
+      "topics": [
+        "communication",
+        "information-geometry",
+        "sheaves",
+        "multi-resolution",
+        "shannon-entropy",
+        "channel-capacity"
+      ],
       "seeds": [
         {
           "label": "What is a sheaf and why does communication need one?",
@@ -312,7 +409,14 @@
       "subtitle": "Geometric Mechanics for Locomotion Across All Scales",
       "chapter": 4,
       "part": "Part I",
-      "topics": ["locomotion", "algorithm", "universal-reconstruction", "three-regimes", "holonomy", "geometric-mechanics"],
+      "topics": [
+        "locomotion",
+        "algorithm",
+        "universal-reconstruction",
+        "three-regimes",
+        "holonomy",
+        "geometric-mechanics"
+      ],
       "seeds": [
         {
           "label": "Is there one algorithm that describes all motion?",
@@ -335,7 +439,14 @@
       "subtitle": "Extending ROM Algebras from Winged & Wriggling Creatures to Cephalopods, Collectives, Active Sheets, Ciliated Synthetics",
       "chapter": 4,
       "part": "Part I",
-      "topics": ["tree-of-life", "rom", "configuration-manifolds", "differential-geometry", "collective-locomotion", "synthetic-biology"],
+      "topics": [
+        "tree-of-life",
+        "rom",
+        "configuration-manifolds",
+        "differential-geometry",
+        "collective-locomotion",
+        "synthetic-biology"
+      ],
       "seeds": [
         {
           "label": "What mathematical structures distinguish insect vs cephalopod locomotion?",
@@ -358,7 +469,15 @@
       "subtitle": "Motion, Information, and Thermodynamics Across Scales",
       "chapter": 30,
       "part": "Part IX",
-      "topics": ["becoming", "unification", "existence", "motion", "communication", "thermodynamics", "life"],
+      "topics": [
+        "becoming",
+        "unification",
+        "existence",
+        "motion",
+        "communication",
+        "thermodynamics",
+        "life"
+      ],
       "seeds": [
         {
           "label": "What does 'becoming' mean in this framework?",
@@ -381,7 +500,13 @@
       "subtitle": "A Foundational, Paradigm-Shifting Framework",
       "chapter": 29,
       "part": "Part IX",
-      "topics": ["value-proposition", "monism", "artificial-intelligence", "synthetic-life", "diagnostics"],
+      "topics": [
+        "value-proposition",
+        "monism",
+        "artificial-intelligence",
+        "synthetic-life",
+        "diagnostics"
+      ],
       "seeds": [
         {
           "label": "How does this framework guide AGI safety?",
@@ -404,7 +529,13 @@
       "subtitle": "Survey, Gaps, and Novelty of a Unified Framework Spanning Biomechanics, Physics, Communication, and Information Geometry",
       "chapter": 27,
       "part": "Part IX",
-      "topics": ["unified-theory", "gaps", "frontiers", "novelty", "cross-domain-synthesis"],
+      "topics": [
+        "unified-theory",
+        "gaps",
+        "frontiers",
+        "novelty",
+        "cross-domain-synthesis"
+      ],
       "seeds": [
         {
           "label": "What are the three critical pillars still missing?",
@@ -427,7 +558,11 @@
       "subtitle": "Motion, Information, and Thermodynamics Across Scales",
       "chapter": null,
       "part": "Cover",
-      "topics": ["cover", "unified-framework", "overview"],
+      "topics": [
+        "cover",
+        "unified-framework",
+        "overview"
+      ],
       "seeds": [
         {
           "label": "Start an introduction to the framework",
@@ -439,10 +574,15 @@
       "id": "poster-020",
       "filename": "22805.png",
       "title": "Chapter Map and Canonical Overview",
-      "subtitle": "Complete Structure: Parts I–IX, Chapters 1–30, Appendices A–H",
+      "subtitle": "Complete Structure: Parts I\u2013IX, Chapters 1\u201330, Appendices A\u2013H",
       "chapter": null,
       "part": "Roadmap",
-      "topics": ["roadmap", "structure", "dependencies", "ontology"],
+      "topics": [
+        "roadmap",
+        "structure",
+        "dependencies",
+        "ontology"
+      ],
       "seeds": [
         {
           "label": "Where should I start reading?",
